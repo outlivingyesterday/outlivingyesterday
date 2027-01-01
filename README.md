@@ -20,7 +20,7 @@ I enjoy understanding how technology works, building things from scratch and doc
 
 A collaborative homelab project exploring:
 
-- Ubuntu Server
+- Using a Ubuntu Server on a Homelab PC
 - Linux administration
 - SSH and remote access
 - Tailscale networking
@@ -28,7 +28,7 @@ A collaborative homelab project exploring:
 
 ## 📚 Currently Learning
 
-- Linux
+- How to use Linux
 - Networking fundamentals
 - Systems administration
 - Cybersecurity
@@ -37,7 +37,7 @@ A collaborative homelab project exploring:
 ## 🔧 Interests
 
 - Homelab infrastructure
-- Hardware and servers
+- Tinkering With Hardware and servers
 - Network engineering
 - System administration
 - Security monitoring
