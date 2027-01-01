@@ -8,6 +8,36 @@
   <strong>IT & Cybersecurity Student | Homelabbing | Networking</strong>
 </p>
 
+# Distributed Homelab Infrastructure
+
+A collaborative homelab project by Michael and Theodore, exploring Linux administration, networking, IT infrastructure and cybersecurity through practical experimentation.
+
+---
+
+## Project Overview
+
+The project will initially involve building and configuring a single homelab PC to establish a functional test environment.
+
+This initial system will be used to gain practical experience with server hardware, operating systems, Linux administration and networking fundamentals.
+
+Once the initial environment is established and tested, the project may expand into a distributed homelab connecting infrastructure across two separate residential networks.
+
+## Project Objectives
+
+- Gain practical experience with Linux system administration.
+- Understand server hardware and infrastructure configuration.
+- Deploy and administer Ubuntu Server.
+- Develop networking and remote administration skills.
+- Configure SSH for secure remote access.
+- Explore virtualisation and server management.
+- Experiment with cybersecurity tools and practices.
+- Document configurations, troubleshooting and technical findings.
+
+## Project Documentation
+
+The following report outlines the project's initial brainstorm, overview, purpose, proposed roadmap and hardware inventory.
+
+**[View DISTRIBUTED HOMELAB PROJECT (PDF)](documentation/project-report/DISTRIBUTED%20HOMELAB%20PROJECT.pdf)**
 ---
 
 I'm currently learning about IT infrastructure, Linux administration, networking and cybersecurity.
