@@ -56,28 +56,3 @@ Additionally, we intend to use our Homelab to understand:
   <img src="banner 3.jpg" width="100%" alt="Michael's GitHub banner">
 </p> 
 ---
----
-
-# 🖥️ Our Distributed Homelab Infrastructure
-
-## Project Overview
-
-A collaborative homelab project by Michael and Theodore, exploring Linux administration, networking, IT infrastructure and cybersecurity.
-
-### Project Report
-
-### 01. Distributed Homelab
-
-![Distributed Homelab](documentation/project-report/DISTRIBUTED%20HOMELAB.jpg)
-
-### 02. Project Overview
-
-![Project Overview](documentation/project-report/PROJECT%20OVERVIEW.jpg)
-
-### 03. Project Purpose
-
-![Project Purpose](documentation/project-report/PROJECT%20PURPOSE.jpg)
-
----
-
----
