@@ -18,21 +18,23 @@ I enjoy understanding how technology works, building things from scratch and doc
 
 ### Distributed Homelab Infrastructure
 
-A collaborative homelab project exploring:
+I am conducting a collaborative homelab project with my friend Theodore. In order to delve into the space of homelabbing. 
+Furthermore, we created this project as a way to move away from using subscriptions to different tech companies such as Netflix, Crunchyroll & Stan.
 
-- Using a Ubuntu Server on a Homelab PC
-- Linux administration
-- SSH and remote access
-- Tailscale networking
-- Infrastructure and security fundamentals
+Additionally, we intend to use our Homelab to understand:
+
+- Linux administration.
+- SSH and remote access.
+- Tailscale networking (we plan to connect our two homelabs together but are starting out with one that we share.)
+- Infrastructure and security fundamentals (how to protect our homelab.)
 
 ## 📚 Currently Learning
 
-- How to use Linux
-- Networking fundamentals
-- Systems administration
-- Cybersecurity
-- Virtualisation and infrastructure
+- How to use Linux.
+- Networking fundamentals.
+- Systems administration.
+- Cybersecurity.
+- Virtualisation and infrastructure.
 
 ## 🔧 Interests
 
