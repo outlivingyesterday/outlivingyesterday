@@ -8,10 +8,6 @@
   <strong>IT & Cybersecurity Student | Homelabbing | Networking</strong>
 </p>
 
-# Distributed Homelab Infrastructure
-
-A collaborative homelab project by Michael and Theodore, exploring Linux administration, networking, IT infrastructure and cybersecurity through practical experimentation.
-
 ---
 
 I'm currently learning about IT infrastructure, Linux administration, networking and cybersecurity.
