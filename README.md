@@ -14,9 +14,9 @@ I'm currently learning about IT infrastructure, Linux administration, networking
 
 I enjoy understanding how technology works, building things from scratch and documenting what I learn along the way.
 
-## 🖥️ Currently Working On
+## 🖥️ I am Currently Working On:
 
-### Distributed Homelab Infrastructure
+### My Distributed Homelab Infrastructure:
 
 I am conducting a collaborative homelab project with my friend Theodore. In order to delve into the space of homelabbing. 
 Furthermore, we created this project as a way to move away from using subscriptions on different streaming platforms such as Netflix, Crunchyroll & Stan. 
@@ -26,6 +26,8 @@ Mainly because we LOVE owning our OWN data and things.
   <img src="sam%20altman.jpg" width="50%" alt="Sam Altman">
 </p>
 
+Take THAT Sam Altman.
+
 Additionally, we intend to use our Homelab to understand:
 
 - Linux administration.
@@ -33,7 +35,7 @@ Additionally, we intend to use our Homelab to understand:
 - Tailscale networking (we plan to connect our two homelabs together but are starting out with one that we share.)
 - Infrastructure and security fundamentals (how to protect our homelab.)
 
-## 📚 Currently Learning
+## 📚 I Am Currently Learning:
 
 - How to use Linux.
 - Networking fundamentals.
@@ -41,9 +43,9 @@ Additionally, we intend to use our Homelab to understand:
 - Cybersecurity.
 - Virtualisation and infrastructure.
 
-## 🔧 Interests
+## 🔧 My Interests:
 
-- Homelab infrastructure
+- Homelab infrastructure.
 - Tinkering With Hardware and servers
 - Network engineering
 - System administration
