@@ -66,12 +66,6 @@ A collaborative homelab project by Michael and Theodore, exploring Linux adminis
 
 ### Project Report
 
----
-
-# 🖥️ Distributed Homelab Infrastructure
-
-## Project Report
-
 ### 01. Distributed Homelab
 
 ![Distributed Homelab](documentation/project-report/DISTRIBUTED%20HOMELAB.jpg)
