@@ -66,13 +66,24 @@ A collaborative homelab project by Michael and Theodore, exploring Linux adminis
 
 ### Project Report
 
-#### 01. Distributed Homelab
-![Distributed Homelab](documentation/project-report/01-distributed-homelab.jpeg)
+---
 
-#### 02. Project Overview
-![Project Overview](documentation/project-report/02-project-overview.jpeg)
+# 🖥️ Distributed Homelab Infrastructure
 
-#### 03. Project Purpose
-![Project Purpose](documentation/project-report/03-project-purpose.jpeg)
+## Project Report
+
+### 01. Distributed Homelab
+
+![Distributed Homelab](documentation/project-report/DISTRIBUTED%20HOMELAB.jpg)
+
+### 02. Project Overview
+
+![Project Overview](documentation/project-report/PROJECT%20OVERVIEW.jpg)
+
+### 03. Project Purpose
+
+![Project Purpose](documentation/project-report/PROJECT%20PURPOSE.jpg)
+
+---
 
 ---
