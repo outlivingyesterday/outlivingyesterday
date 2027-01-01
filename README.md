@@ -22,6 +22,10 @@ I am conducting a collaborative homelab project with my friend Theodore. In orde
 Furthermore, we created this project as a way to move away from using subscriptions on different streaming platforms such as Netflix, Crunchyroll & Stan. 
 Mainly because we LOVE owning our OWN data and things. 
 
+<p align="center">
+  <img src="sam%20altman.jpg" width="50%" alt="Sam Altman">
+</p>
+
 Additionally, we intend to use our Homelab to understand:
 
 - Linux administration.
