@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <!-- PROFILE BANNER -->
 <p align="center">
   <img src="assets/banner.jpeg" width="100%" alt="Gold and navy profile banner"/>
