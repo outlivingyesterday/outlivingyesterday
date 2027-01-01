@@ -1,13 +1,11 @@
-
-<!-- PROFILE BANNER -->
 <p align="center">
-  <img src="assets/banner.jpeg" width="100%" alt="Gold and navy profile banner"/>
+  <img src="assets/banner.jpeg" width="100%" alt="Michael's GitHub banner">
 </p>
 
 <h1 align="center">Hey, I'm Michael 👋</h1>
 
 <p align="center">
-  <b>IT & Cybersecurity Student | Homelabbing | Networking</b>
+  <strong>IT & Cybersecurity Student | Homelabbing | Networking</strong>
 </p>
 
 ---
@@ -49,17 +47,3 @@ A collaborative homelab project exploring:
 <p align="center">
   <i>Learning, building and improving one project at a time.</i>
 </p>
-<!--
-**outlivingyesterday/outlivingyesterday** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
