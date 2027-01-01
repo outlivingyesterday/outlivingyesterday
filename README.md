@@ -19,7 +19,8 @@ I enjoy understanding how technology works, building things from scratch and doc
 ### Distributed Homelab Infrastructure
 
 I am conducting a collaborative homelab project with my friend Theodore. In order to delve into the space of homelabbing. 
-Furthermore, we created this project as a way to move away from using subscriptions to different tech companies such as Netflix, Crunchyroll & Stan.
+Furthermore, we created this project as a way to move away from using subscriptions on different streaming platforms such as Netflix, Crunchyroll & Stan. 
+Mainly because we LOVE owning our OWN data and things. 
 
 Additionally, we intend to use our Homelab to understand:
 
