@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" width="100%" alt="Michael's GitHub banner">
+  <img src="banner 2.jpg" width="100%" alt="Michael's GitHub banner">
 </p>
 
 <h1 align="center">Hey, I'm Michael 👋</h1>
