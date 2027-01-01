@@ -55,4 +55,3 @@ Additionally, we intend to use our Homelab to understand:
 <p align="center">
   <img src="banner 3.jpg" width="100%" alt="Michael's GitHub banner">
 </p> 
----
