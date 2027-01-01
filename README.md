@@ -52,7 +52,6 @@ Additionally, we intend to use our Homelab to understand:
 - Security monitoring
 
 ---
-
 <p align="center">
-  <i>Learning, building and improving one project at a time.</i>
-</p>
+  <img src="banner 3.jpg" width="100%" alt="Michael's GitHub banner">
+</p> 
