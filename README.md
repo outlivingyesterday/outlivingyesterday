@@ -20,7 +20,7 @@ I enjoy understanding how technology works, building things from scratch and doc
 
 I am conducting a collaborative homelab project with my friend Theodore. In order to delve into the space of homelabbing. 
 Furthermore, we created this project as a way to move away from using subscriptions on different streaming platforms such as Netflix, Crunchyroll & Stan. 
-Mainly because we LOVE owning our OWN data and technology. 
+Mainly because we LOVE owning our OWN data and technology, ESPECIALLY our RAM.
 
 <p align="center">
   <img src="sam%20altman.jpg" width="50%" alt="Sam Altman">
